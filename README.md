@@ -8,11 +8,29 @@
 
 ---
 
-### 🚀 What I've built
+### ⭐ Featured
+
+#### 🚗 [BMW DMC AI Verifier](https://github.com/khanportfolio/bmw-dmc-ai-verifier) — BMW Innovation Challenge hackathon
+Scans Data Matrix codes on car parts with a camera and checks them against BMW's part-marking rules in real time.
+I built the **rule engine for 26 real code layouts**, a **self-healing correction** for codes damaged up to ~30 %, and **ISO 29158-style defect visualisation** — covered by **160+ backend and 50+ frontend tests**.
+`Python` `FastAPI` `TypeScript` `Computer Vision` `WebSocket`
+
+#### 🐉 [Dragon Ball Z: Budokai Tenkaichi 3 — PC port](https://github.com/khanportfolio/Tenkaichi3Decomp/commits/shift-o-settings/?author=khanportfolio) — game engineering in C
+Contributor to a native PC port of the PS2 classic (built on a community decompilation — no emulator, no game data).
+**[143 commits](https://github.com/khanportfolio/Tenkaichi3Decomp/commits/shift-o-settings/?author=khanportfolio)** since Nov 2026, including:
+- 🌐 **Online play** — rollback netcode, automatic input delay for long-distance matches, lobby, friends, ranked quick match, voice chat
+- 🍎 **macOS port** — Retina rendering, separate render thread, crash fixes for Apple Silicon
+- 🎨 **Renderer** — post-processing pass (sharpen, glow, colour, vignette), anisotropic filtering, smooth-motion timing
+- 🧍 **3D character select**, custom fighters, stages and music from outside the disc
+
+`C` `Vulkan` `OpenGL` `Netcode` `Reverse engineering` `Cross-platform`
+
+---
+
+### 🚀 Business software I've built
 
 | Project | Stack | Result |
 |---|---|---|
-| **BMW DMC AI Verifier** (hackathon, team) | Python · FastAPI · TypeScript · computer vision | Validation engine for 26 real BMW part-marking layouts, self-healing correction for codes damaged up to ~30 %, **160+ backend and 50+ frontend tests** |
 | **ReRent Blog Studio** | Python · Django · Claude API | AI content platform – **10 h/week workflow → 60 min** |
 | **ReRent CRM** | Python · Django · Claude API | B2B CRM for **6,300+ companies**, import/dedup engine, pipeline forecasting, AI email composer |
 | **AI Lead Generation Engine** | Python · web scraping · Linux/VPS · OpenAI API | Covers all 16 German states – **10–12 months of research in 1.2 months** |
