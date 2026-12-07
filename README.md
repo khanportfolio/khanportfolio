@@ -19,7 +19,7 @@ I built the **rule engine for 26 real code layouts**, a **self-healing correctio
 Contributor to a native PC port of the PS2 classic (built on a community decompilation — no emulator, no game data).
 **[143 commits](https://github.com/khanportfolio/Tenkaichi3Decomp/commits/shift-o-settings/?author=khanportfolio)** since Nov 2026, including:
 - 🌐 **Online play** — rollback netcode, automatic input delay for long-distance matches, lobby, friends, ranked quick match, voice chat
-- 🍎 **macOS port** — Retina rendering, separate render thread, crash fixes for Apple Silicon
+- 🍎 **macOS port** — Retina rendering, separate render thread, crash fixes for online matches on Mac
 - 🎨 **Renderer** — post-processing pass (sharpen, glow, colour, vignette), anisotropic filtering, smooth-motion timing
 - 🧍 **3D character select**, custom fighters, stages and music from outside the disc
 
