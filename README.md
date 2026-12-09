@@ -60,4 +60,4 @@ Contributor to a native PC port of the PS2 classic (built on a community decompi
 
 ### 🌍 Languages
 
-English (C2) · German (B1) · Hindi / Urdu (native)
+English (C2) · German (A2, B1 course in progress) · Hindi / Urdu (native)
